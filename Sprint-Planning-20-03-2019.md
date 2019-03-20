@@ -2,9 +2,12 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Alberto  | Developer  | 
+| Jordi B  | Developer  |  
+| Juan  | Developer  |  
+| Genís |  Front-End Expert | 
+| Jordi S |  Front-End Expert |  
+| Sergi |  Scrum Master |  
 
 
 ## Spring Planing Overview
