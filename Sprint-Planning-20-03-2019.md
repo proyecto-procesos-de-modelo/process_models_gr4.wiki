@@ -1,24 +1,22 @@
-# Sprint Planing Title (YY-MM-YYYY)
+# Sprint Planing (20-03-2019)
 
 | Assistant  | Role  |  
 |---|---|
-| Alberto  | Developer  | 
-| Jordi B  | Developer  |  
-| Juan  | Developer  |  
+| Alberto  | Back-End & Front-End Expert  | 
+| Jordi B.  | Back-End Expert  |  
+| Juan  | Back-End Expert  |  
 | Genís |  Front-End Expert | 
-| Jordi S |  Front-End Expert |  
-| Sergi |  Scrum Master |  
+| Jordi S. |  Front-End Expert |  
+| Sergi |  Back-End Expert |  
 
 
 ## Spring Planing Overview
 
-*Here you need to include a picture of the Spring Planning in the model Kanban*
-
-
-Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
-
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Alberto  | Task Description  |   
+| Jordi B. |  Task Description |  
+| Juan |  Task Description |  
+| Genís |  Task Description |
+| Jordi S. |  Task Description |
+| Sergi |  Task Description |      
