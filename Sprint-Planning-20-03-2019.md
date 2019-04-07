@@ -2,13 +2,14 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Alberto  | Back-End & Front-End Expert  | 
+| Alberto  | Scrum Master  | 
 | Jordi B.  | Back-End Expert  |  
-| Juan  | Back-End Expert  |  
-| Genís |  Front-End Expert | 
-| Jordi S. |  Front-End Expert |  
+| Juan  | Front-End Expert  |  
+| Genís A. |  Front-End Expert | 
+| Jordi S. |  Back-End Expert |  
 | Sergi |  Back-End Expert |  
-
+| Pep |  Front-End Expert | 
+| Genís M. |  Back-End Expert | 
 
 ## Spring Planing Overview
 
