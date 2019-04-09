@@ -42,6 +42,8 @@
 | T | Crear navbar template | Jordi B | 07/04/19 |
 | T | Crear template form | Pep | 07/04/19 |
 | T | Crear model producte | Alberto | 07/04/19 |
+| T | Crear Login | Genis M | 07/04/19 |
+| T | Crear model Contenidor | Alberto | 07/04/19 |
 | T | Crear restriccions permisos | Alberto | 14/04/19 |
 | T | Crear algorisme assignar localització | Sergi | 14/04/19 |
 | T | Crear handler algoritme de tasques | Sergi | 14/04/19 |
