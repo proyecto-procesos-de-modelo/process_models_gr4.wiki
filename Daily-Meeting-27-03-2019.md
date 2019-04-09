@@ -22,7 +22,7 @@
 ## Actions
 | Type | Description | Owner | Deadline |
 | --- | --- | --- | --- |
-| D | Distribuir les diferents tasques a realitzar entre els diferents membres | All members | 30/03/2019 |
+| D | Distribuir les diferents tasques a realitzar entre els diferents membres | All members | 30/03/19 |
 | T | Crear funció auto-generar | Genís M | 07/04/19 |
 | T | Crear vista Esborrar | Genís M | 07/04/19 |
 | T | Crear vista Detalls | Genís M | 07/04/19 |
