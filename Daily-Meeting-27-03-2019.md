@@ -16,4 +16,5 @@
 
 | Problem | Task | Owner | Description |
 | --- | --- | --- | --- |
-| 0 | Assistance | All group | We had to have a meeting another day for the lack of some members
+| A | Assistance | All group | We had to have a meeting another day for the lack of some members
+| B | Knowledge | Many members | Many members did not have enough knowledge of Django
