@@ -35,4 +35,17 @@
 | T | Crear model Sala | Genís A | 07/04/19 |
 | T | Crear model mapa magatzem | Jordi S | 07/04/19 |
 | T | Crear template form | Pep | 07/04/19 |
-| T | Crear vista Esborrar | Genís M | 07/04/19 |
+| T | Crear template crear | Pep | 07/04/19 |
+| T | Crear template esborrar | Pep | 07/04/19 |
+| T | Crear template llista | Genís A | 07/04/19 |
+| T | Crear vista editar | Genís A | 07/04/19 |
+| T | Crear navbar template | Jordi B | 07/04/19 |
+| T | Crear template form | Pep | 07/04/19 |
+| T | Crear model producte | Alberto | 07/04/19 |
+| T | Crear restriccions permisos | Alberto | 14/04/19 |
+| T | Crear algorisme assignar localització | Sergi | 14/04/19 |
+| T | Crear handler algoritme de tasques | Sergi | 14/04/19 |
+| T | Crear handler cua de prioritats | Jordi S | 14/04/19 |
+| T | Crear config file | Jordi B | 14/04/19 |
+| T | Crear vista mapa | Juan | 14/04/19 |
+| T | Crear urls producte | Alberto | 14/04/19 |
