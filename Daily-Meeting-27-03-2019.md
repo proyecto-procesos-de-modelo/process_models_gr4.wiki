@@ -16,5 +16,12 @@
 
 | Problem | Task | Owner | Description |
 | --- | --- | --- | --- |
-| A | Assistance | All group | We had to have a meeting another day for the lack of some members
-| B | Knowledge | Many members | Many members did not have enough knowledge of Django
+| P1 | Assistance | All group | We had to have a meeting another day for the lack of some members
+| P2 | Knowledge | Many members | Many members did not have enough knowledge of Django
+
+## Actions
+| Type | Description | Owner | Deadline |
+| --- | --- | --- | --- |
+| D | Organize | All members |  |
+| T | 
+| T |
