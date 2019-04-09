@@ -13,11 +13,4 @@
 
 ## Spring Planing Overview
 
-| Team Member  | Overall Task Desription  |  
-|---|---|
-| Alberto  | Task Description  |   
-| Jordi B. |  Task Description |  
-| Juan |  Task Description |  
-| Genís |  Task Description |
-| Jordi S. |  Task Description |
-| Sergi |  Task Description |      
+En aquest primer sprint hem mirat que cada membre elaborés alguna funcionalitat en les diferents parts d'un projecte Django, per tal de poder obtenir una visió global de tot el projecte.     
