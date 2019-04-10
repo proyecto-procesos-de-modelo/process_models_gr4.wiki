@@ -2,7 +2,13 @@
 ## Work Scheduled/Performed
 | Action | Brief Description | Completed |
 | --- | --- | --- |
-| Overall Action 1 Title | Task Description | [Yes/No] |
+| Create Models | Create the different models | Yes |
+| Create Views | Create the different views | Yes [90%] |
+| Create Urls | Create the different urls | Yes [90%] |
+| Create Login | Create different views | Yes |
+| Create templates | Create different templates | Yes |
+| Create algorithm | Create two algorithm to automate work | No |
+| Integrate Mock-UP | Integrate Mock-Up into Django | In progress |
 
 ## Burn-down Graph
 
