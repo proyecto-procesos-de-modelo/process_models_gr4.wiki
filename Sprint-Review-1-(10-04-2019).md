@@ -32,7 +32,7 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement | Description |
 | --- | --- |
-| Client Improvement Action 1 | El cliente quiere mejorar el CSS una vez visto nuestro prototipo |
-| Client Improvement Action 2 | Indicar el porcentage de la capacidad de ocupado de la sala |
-| Client Improvement Action 3 | Modificar el "Abrir" y "Cerrar" sala |
-| Client Improvement Action 4 | Siempre la pantalla principal al acceder debe de ser la de "Tareas" |
+| Client Improv Action 1 | El cliente quiere mejorar el CSS una vez visto nuestro prototipo |
+| Client Improv Action 2 | Indicar el porcentage de la capacidad de ocupado de la sala |
+| Client Improv Action 3 | Modificar el "Abrir" y "Cerrar" sala |
+| Client Improv Action 4 | Siempre la pantalla principal al acceder debe de ser la de "Tareas" |
