@@ -25,4 +25,5 @@ Here we need an image reflecting the advances in the Burn-up graph. Complementin
 For the conclusions we need to reflect improvement points reflected by our customer.
 
 | Client Improvement | Description |
-| Client Improvement Action 1 | Task Description |
+| --- | --- |
+| Client Improvement Action 1 | El cliente quiere mejorar el CSS una vez visto nuestro prototipo |
