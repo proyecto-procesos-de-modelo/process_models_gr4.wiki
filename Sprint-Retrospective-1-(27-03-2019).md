@@ -2,9 +2,14 @@
 
 | Assistant | Role |
 | --- | --- |
-| XXXXX | Developer
-| XXXXX | Front-End Expert
-| XXXXX | Scrum Master
+| Alberto  | Django Expert  | 
+| Jordi B.  | Back-End Expert  |  
+| Juan  | Front-End Expert  |  
+| Genís A. |  Front-End Expert | 
+| Jordi S. |  Back-End Expert |  
+| Sergi |  Scrum Master |  
+| Pep |  Front-End Expert | 
+| Genís M. |  Developer | 
 
 ## Retrospective Overview
 
@@ -24,6 +29,11 @@
 ## Next Sprint Team Organization
 | Assistant | Role |
 | --- | --- |
-| XXXXX | Developer
-| XXXXX | Front-End Expert
-| XXXXX | Scrum Master
+| Alberto  | Django Expert  | 
+| Jordi B.  | Back-End Expert  |  
+| Juan  | Front-End Expert  |  
+| Genís A. |  Front-End Expert | 
+| Jordi S. |  Back-End Expert |  
+| Sergi |  Scrum Master |  
+| Pep |  Front-End Expert | 
+| Genís M. |  Developer | 
