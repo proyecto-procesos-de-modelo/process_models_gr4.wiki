@@ -1,4 +1,4 @@
-# Daily Meeting 2 24-04-2019
+# Daily Meeting 2 (24-04-2019)
 
 | Assistant  | Role  |  
 |---|---|
