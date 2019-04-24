@@ -29,11 +29,11 @@
 ## Next Sprint Team Organization
 | Assistant | Role |
 | --- | --- |
-| Alberto  | Django Expert  | 
+| Alberto  | Scrum Master  | 
 | Jordi B.  | Back-End Expert  |  
 | Juan  | Front-End Expert  |  
 | Genís A. |  Front-End Expert | 
 | Jordi S. |  Back-End Expert |  
-| Sergi |  Scrum Master |  
+| Sergi | Developer  |  
 | Pep |  Front-End Expert | 
-| Genís M. |  Developer | 
+| Genís M. |  Django Expert | 
