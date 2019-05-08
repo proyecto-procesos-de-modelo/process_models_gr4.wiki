@@ -17,7 +17,6 @@
 | --- | --- |
 | XXXXX | Description of the identified issue in the team/management/development |
 | XXXXX | Description of the identified issue in the team/management/development |
-| XXXXX | Description of the identified issue in the team/management/development |
 
 ## Restrospective Actions
 | Action | Description |
