@@ -22,3 +22,4 @@
 | T | Create "Fichar" | Jordi S | 08/04/19 |
 | T | Create actions for CEO | Jordi B | 12/04/19 |
 | T | Modify CSS | Pep & Genis A | 22/04/19 |
+| T | Auto-Review - Find problems and improvements | All | 22/04/19 |
