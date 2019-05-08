@@ -23,7 +23,6 @@
 | --- | --- |
 | 1 | Crear un historial de tareas y productos con opción de filtrar |
 | 2 | Realizar las consultas a la API y almacenar la información recibida |
-| Action 3 | Description of the action to overcome the identified issues |
 
 ## Next Sprint Team Organization
 | Assistant | Role |
