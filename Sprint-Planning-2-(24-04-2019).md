@@ -1,4 +1,4 @@
-# Sprint Planing 2 (24-04-2019)
+# Sprint Planning 2 (24-04-2019)
 
 | Assistant  | Role  |  
 |---|---|
