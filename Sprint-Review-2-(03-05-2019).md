@@ -3,6 +3,20 @@
 | Action | Brief Description | Completed |
 | --- | --- | --- |
 | Create Models | Create the different models | Yes |
+| Profile Permisions | Create restrictions permisions | Yes |
+| Autoassign location | Design location algorithm | 50% |
+| Task's assigner | Design task's handler algorithm | 50% |
+| Consultas API | Connect to API Rest | Yes |
+| Config | Create config file | Yes |
+| Redirect | Create getRedirectUrl() | Yes |
+| Exclude fields | Create getExcludeFields() | Yes |
+| Method getUrls | Create getUrls() | Yes |
+| Mock-Up to Django | Integrate Mock-UP into Django | Yes |
+| Room Map | Create Room Map | 50% |
+| "Tecnico de Mantenimiento" | Create Tecnico de Mantenimiento profile | Yes |
+| "Datos" | Create "datos" view | Yes |
+| Modify Room | Modify Room models, more atributes | Yes |
+| "Reparaciones" | Create Reparaciones view | Yes |
 
 
 ## Burn-down Graph
