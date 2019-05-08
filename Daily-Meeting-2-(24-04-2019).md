@@ -19,13 +19,16 @@
 | --- | --- | --- | --- |
 | D | Distribuir les diferents tasques a realitzar entre els diferents membres | All members | 30/03/19 |
 | T | Create restrictions permisions | Alberto | 07/04/19 |
-| T | Design location algorithm | - | 07/04/19 |
-| T | Design task's handler algorithm | - | 07/04/19 |
+| T | Design location algorithm | Sergi | 07/04/19 |
+| T | Design task's handler algorithm | Jordi S | 07/04/19 |
 | T | Connect to API Rest | Alberto | 07/04/19 |
 | T | Create config file | Jordi B | 07/04/19 |
-| T | Create getRedirectUrl() | - | 07/04/19 |
-| T | Create getExcludeFields() | - | 07/04/19 |
-| T | Create getUrls() | - | 07/04/19 |
-| T | Create CEO profile  | Sergi | 07/04/19 |
+| T | Create getRedirectUrl() | Genis M | 07/04/19 |
+| T | Create getExcludeFields() | Genis M | 07/04/19 |
+| T | Create getUrls() | Genis A | 07/04/19 |
 | T | Integrate Mock-UP into Django | Alberto & Sergi | 07/04/19 |
-| T | Create Room Map | - | 07/04/19 |
+| T | Create Room Map | Alberto | 07/04/19 |
+| T | Create Tecnico de Mantenimiento profile | Juan | 24/04/19 |
+| T | Create "datos" view | Pep | 24/04/19 |
+| T | Modify Room models (more atributes) | Genis M | 24/04/19 |
+| T | Create Reparaciones view | Jordi S | 24/04/19 |
