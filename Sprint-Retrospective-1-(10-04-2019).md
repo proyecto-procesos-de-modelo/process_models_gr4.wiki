@@ -15,16 +15,14 @@
 
 | Team Member |	Issue Found |
 | --- | --- |
-| XXXXX | Description of the identified issue in the team/management/development |
-| XXXXX | Description of the identified issue in the team/management/development |
-| XXXXX | Description of the identified issue in the team/management/development |
+| Sergi | Debemos aumentar el sistema de notificaciones pues, al sustituir el modelo "tablones", es nuestro mecanismo para avisar y notificar a un trabajador de alguna acción que deba conocer. |
+| Sergi | Debemos tener un control de los operarios que están trabajando esa jornada laboral actual respecto de la plantilla total para evitar asignar tareas a operarios que ese día no están trabajando. |
 
 ## Restrospective Actions
 | Action | Description |
 | --- | --- |
-| Action 1 | Description of the action to overcome the identified issues |
-| Action 2 | Description of the action to overcome the identified issues |
-| Action 3 | Description of the action to overcome the identified issues |
+| Action 1 | Esquematizar que avisos importantes querrá recibir cada perfil de trabajador de la empresa e implementarlo |
+| Action 2 | Añadir el botón fichar para tener un control de los operarios disponibles |
 
 ## Next Sprint Team Organization
 | Assistant | Role |
