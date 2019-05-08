@@ -15,14 +15,14 @@
 
 | Team Member |	Issue Found |
 | --- | --- |
-| XXXXX | Description of the identified issue in the team/management/development |
-| XXXXX | Description of the identified issue in the team/management/development |
+| Sergi | Necesidad de generar un historial de tareas y productos |
+| Alberto | Cambiar el sistema de registro de producto y adaptarlo a la app |
 
 ## Restrospective Actions
 | Action | Description |
 | --- | --- |
-| Action 1 | Description of the action to overcome the identified issues |
-| Action 2 | Description of the action to overcome the identified issues |
+| 1 | Crear un historial de tareas y productos con opción de filtrar |
+| 2 | Realizar las consultas a la API y almacenar la información recibida |
 | Action 3 | Description of the action to overcome the identified issues |
 
 ## Next Sprint Team Organization
