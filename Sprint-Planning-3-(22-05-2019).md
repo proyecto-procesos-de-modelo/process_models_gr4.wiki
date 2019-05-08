@@ -1,4 +1,4 @@
-# Sprint Planing 3 (22-05-2019)
+# Sprint Planning 3 (22-05-2019)
 
 | Assistant  | Role  |  
 |---|---|
