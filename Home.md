@@ -8,6 +8,7 @@
 ## Daily Meetings
 * [DM 1 (27/03/19)](https://github.com/proyecto-procesos-de-modelo/process_models_gr4/wiki/Daily-Meeting-1-(27-03-2019))
 * [DM 2 (24/04/19)](https://github.com/proyecto-procesos-de-modelo/process_models_gr4/wiki/Daily-Meeting-2-(24-04-2019))
+* [DM 3 (08/05/19)](https://github.com/proyecto-procesos-de-modelo/process_models_gr4/wiki/Daily-Meeting-3-(8-05-2019))
 
 ## Sprint Review
 * [SR 1 (10/04/19)](https://github.com/proyecto-procesos-de-modelo/process_models_gr4/wiki/Sprint-Review-1-(10-04-2019))
